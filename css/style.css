@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+}
+
+/* HEADER */
+.header {
+    background: #ff6f00;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    color: white;
+}
+
+.header ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO (simulado con colores) */
+.hero {
+    background: linear-gradient(135deg, #ff6f00, #ffa040);
+    height: 350px;
+    padding-top: 120px;
+    text-align: center;
+    color: white;
+}
+
+.boton {
+    display: inline-block;
+    background: white;
+    color: #ff6f00;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+/* TARJETAS */
+.cards {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: #fff;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* LISTA */
+.lista {
+    margin-top: 20px;
+    max-width: 600px;
+    margin-inline: auto;
+    text-align: left;
+}
+
+/* FORMULARIO */
+.form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form input, .form textarea {
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+.footer {
+    background: #ff6f00;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
